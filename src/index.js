@@ -4,6 +4,20 @@ import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 
+// Convert non-Error promise rejections so the error overlay shows a message instead of "Unknown promise rejection reason"
+window.addEventListener('unhandledrejection', (event) => {
+  const reason = event.reason;
+  if (reason instanceof Error) return;
+  const message = reason == null
+    ? 'Unknown error'
+    : typeof reason === 'object' && reason !== null && 'message' in reason
+      ? String(reason.message)
+      : typeof reason === 'object'
+        ? JSON.stringify(reason)
+        : String(reason);
+  event.reason = new Error(message);
+});
+
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>

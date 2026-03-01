@@ -11,6 +11,9 @@
 # production
 /build
 
+# downloaded channel data
+/channel-exports
+
 # misc
 .DS_Store
 .env

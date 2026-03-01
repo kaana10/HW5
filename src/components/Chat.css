@@ -249,6 +249,39 @@
   letter-spacing: -0.01em;
 }
 
+.chat-db-error {
+  padding: 0.75rem 1.5rem;
+  background: rgba(248, 113, 113, 0.15);
+  border-bottom: 1px solid rgba(248, 113, 113, 0.3);
+  color: #fca5a5;
+  font-size: 0.9rem;
+}
+
+.chat-db-error strong {
+  color: #f87171;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.chat-db-error-msg {
+  display: block;
+  margin-bottom: 0.35rem;
+  word-break: break-word;
+}
+
+.chat-db-error-hint {
+  display: block;
+  font-size: 0.8rem;
+  opacity: 0.95;
+}
+
+.chat-db-error-hint code {
+  background: rgba(0,0,0,0.25);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  font-size: 0.85em;
+}
+
 /* Messages */
 
 .chat-messages {
@@ -974,4 +1007,199 @@
 
 .chat-empty-state p {
   margin: 0;
+}
+
+/* ── Metric vs time chart ────────────────────────────────────────────────── */
+.metric-vs-time-chart {
+  margin: 1rem 0 0.4rem;
+  padding: 1rem 0.5rem 0.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.metric-vs-time-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.metric-vs-time-btn {
+  padding: 0.35rem 0.75rem;
+  background: rgba(99, 102, 241, 0.25);
+  border: 1px solid rgba(129, 140, 248, 0.35);
+  border-radius: 8px;
+  color: #a5b4fc;
+  font-size: 0.8rem;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.metric-vs-time-btn:hover {
+  background: rgba(99, 102, 241, 0.4);
+  color: #c7d2fe;
+}
+
+.metric-vs-time-tooltip {
+  background: rgba(15, 15, 35, 0.95);
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  color: #e2e8f0;
+}
+
+.metric-vs-time-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 2rem;
+}
+
+.metric-vs-time-modal-content {
+  background: rgba(20, 20, 40, 0.98);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 1.5rem;
+  max-width: 90vw;
+  max-height: 90vh;
+  overflow: auto;
+}
+
+.metric-vs-time-modal-content h3 {
+  margin: 0 0 1rem;
+  font-size: 1rem;
+  color: #fff;
+}
+
+.metric-vs-time-close {
+  margin-top: 1rem;
+  padding: 0.4rem 0.9rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  color: #e2e8f0;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.metric-vs-time-close:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ── Video card ──────────────────────────────────────────────────────────── */
+.video-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1rem 0 0.4rem;
+  padding: 0.75rem 1rem;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+  max-width: 400px;
+}
+
+.video-card:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.video-card-thumb {
+  width: 120px;
+  height: 68px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.video-card-thumb-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.3);
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 1.5rem;
+}
+
+.video-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.video-card-title {
+  font-weight: 600;
+  color: #fff;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.video-card-hint {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+/* ── Generated image ─────────────────────────────────────────────────────── */
+.generated-image-block {
+  margin: 1rem 0 0.4rem;
+}
+
+.generated-image-img {
+  max-width: 100%;
+  max-height: 320px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+  display: block;
+}
+
+.generated-image-img:hover {
+  border-color: rgba(99, 102, 241, 0.4);
+}
+
+.generated-image-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.generated-image-enlarged {
+  max-width: 95vw;
+  max-height: 85vh;
+  border-radius: 12px;
+  display: block;
+}
+
+.generated-image-placeholder {
+  margin: 1rem 0 0.4rem;
+  padding: 0.75rem 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px dashed rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.9rem;
+}
+
+.json-chip.json-chip {
+  background: rgba(129, 140, 248, 0.12);
+  border-color: rgba(129, 140, 248, 0.28);
+}
+
+.json-chip .csv-chip-name { color: #a5b4fc; }
+.json-chip .csv-chip-meta { color: rgba(165, 180, 252, 0.6); }
+.json-chip .csv-chip-remove:hover { color: #a5b4fc; }
+
+.msg-csv-badge.json-badge {
+  background: rgba(129, 140, 248, 0.15);
+  border-color: rgba(129, 140, 248, 0.25);
+  color: #a5b4fc;
 }
